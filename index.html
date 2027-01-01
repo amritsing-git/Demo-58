@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff6fa"><meta name="description" content="SoftLoop — cute accessories, little things and big happiness. Shop scrunchies, bows and handmade gifts.">
+  <title>SoftLoop | Cute Accessories & Little Gifts</title>
+  <link rel="icon" type="image/png" href="assets/softloop-logo.png"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A little happiness, delivered to your doorstep ♡ <span>All India delivery</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="SoftLoop home"><img src="assets/softloop-logo.png" alt="SoftLoop logo"><span>softloop<span class="brand-dot">.</span><small>little things, big happiness</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">Our Story</a><a href="#contact">Contact</a></nav>
+    <button class="cart-button" id="openCart" aria-label="Open shopping bag">Bag <span id="cartCount">0</span></button>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy"><p class="eyebrow">MADE WITH LOVE · WORN WITH JOY</p><h1>Little things.<br><em>Big happiness.</em></h1><p class="hero-text">The cutest accessories to add a little extra lovely to your everyday. Find your new favourites at SoftLoop.</p><div class="hero-actions"><a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a><a class="text-link" href="#about">Get to know us</a></div><div class="hero-note"><span>♡</span> Cute finds, happy vibes, always.</div></div>
+      <div class="hero-art" aria-label="SoftLoop brand artwork"><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="hero-sticker"><img src="assets/softloop-logo.png" alt="SoftLoop"></div><span class="float float-bow">🎀</span><span class="float float-heart">♡</span><span class="float float-spark">✦</span><span class="float float-flower">✿</span><div class="hero-caption">A little softness<br>for your everyday.</div></div>
+    </section>
+    <section class="trust-strip"><div><b>♡</b><span>Made with care</span></div><div><b>✧</b><span>Everyday cuteness</span></div><div><b>➜</b><span>All India delivery</span></div><div><b>☏</b><span>Easy WhatsApp orders</span></div></section>
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">THE SOFTLOOP EDIT</p><h2>Find your <em>happy</em></h2><p class="muted">A few lovely things, picked to make your day.</p></div><a class="text-link desktop-link" href="#contact">Need something custom? ↗</a></div>
+      <div class="shop-tools"><div class="category-tabs" id="categoryTabs"><button class="active" data-category="All">All items</button><button data-category="Scrunchies">Scrunchies</button><button data-category="Accessories">Accessories</button><button data-category="Gifts">Gifts</button></div><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search the collection..."></label></div>
+      <div class="product-grid" id="productGrid"></div><p class="catalog-note">Demo catalogue · Product names and prices are sample details. Update them before publishing.</p>
+    </section>
+    <section class="story-section" id="about"><div class="story-art"><div class="story-circle"><span>soft</span><strong>♡</strong><span>moments</span></div><span class="story-spark s1">✦</span><span class="story-spark s2">✿</span></div><div class="story-copy"><p class="eyebrow">A NOTE FROM SOFTLOOP</p><h2>Small joys make<br><em>the sweetest days.</em></h2><p>SoftLoop is all about cute accessories and thoughtful little surprises. From everyday scrunchies to giftable goodies, every order is packed with care and a whole lot of love.</p><p>Have an idea in mind? Tell us what you’re looking for — we love a custom request.</p><a href="#contact" class="button button-outline">Say hello <span>♡</span></a></div></section>
+    <section class="custom-banner"><div><p class="eyebrow">SOMETHING SPECIAL IN MIND?</p><h2>Let's make it <em>yours.</em></h2><p>Custom requests and gifting enquiries are welcome.</p></div><a class="button button-light" href="#contact">Talk to us ↗</a></section>
+    <section class="contact-section section-wrap" id="contact"><div><p class="eyebrow">WE’RE JUST A MESSAGE AWAY</p><h2>Let’s make<br><em>you smile.</em></h2><p class="muted">For prices, orders, custom requests or a little help choosing — reach out on WhatsApp or Instagram.</p><div class="contact-links"><a class="button button-dark" id="whatsappLink" href="#">Chat on WhatsApp ↗</a><a class="button button-outline" href="https://instagram.com/my.softloop" target="_blank" rel="noopener">Instagram ↗</a></div></div><div class="contact-card"><span class="contact-heart">♡</span><p class="eyebrow">SOFTLOOP PROMISE</p><h3>Every parcel,<br>packed with love.</h3><p>Thank you for supporting a small business. It means the world!</p><div class="contact-line"></div><small>Little things, big happiness. ♡</small></div></section>
+  </main>
+  <footer><a class="footer-brand" href="#home">softloop<span>.</span></a><p>Little things, big happiness! ♡</p><div><a href="#shop">Shop</a><a href="#about">Our story</a><a href="#contact">Contact</a></div><small>© <span id="year"></span> SoftLoop. Made with love.</small></footer>
+  <div class="cart-overlay" id="cartOverlay"></div><aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag"><div class="cart-head"><div><p class="eyebrow">YOUR LITTLE FINDS</p><h3>Your bag <span id="drawerCount">(0)</span></h3></div><button id="closeCart" class="close-cart" aria-label="Close bag">×</button></div><div id="cartItems" class="cart-items"><div class="empty-cart"><span>♡</span><h4>Your bag is waiting</h4><p>Add a little happiness to it.</p></div></div><div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">₹0</strong></div><p>Delivery charges, if any, will be confirmed on WhatsApp.</p><button class="button button-dark checkout" id="checkoutBtn">Order on WhatsApp ↗</button></div></aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body></html>
